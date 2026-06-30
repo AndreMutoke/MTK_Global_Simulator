@@ -1,0 +1,21 @@
+[2026-06-25 14:19:10] [SÉCURITÉ] Échec de PIN sur consultation solde pour 243970000001. Essais restants: 2
+[2026-06-25 14:19:48] [SÉCURITÉ] Échec de PIN sur consultation solde pour 243970000001. Essais restants: 1
+[2026-06-25 14:20:13] [SÉCURITÉ] Échec de PIN sur consultation solde pour 243970000001. Essais restants: 0
+[2026-06-25 14:20:33] [SÉCURITÉ] Rejet de requête: Le compte 243970000001 est COMPTE_BLOQUE (Activité suspecte détectée).
+[2026-06-25 14:22:39] [MFA_ECHEC] Informations d'identité incorrectes lors du KYC pour 243970000001. Saisie: NGOY MUTOMBO
+[2026-06-25 14:24:56] [SÉCURITÉ] Rejet de requête: Le compte 243970000001 est COMPTE_BLOQUE (Activité suspecte détectée).
+[2026-06-25 14:27:26] [KYC_SUCCES] Identité confirmée pour déblocage standard de 243970000001.
+[2026-06-25 14:00:00] [SÉCURITÉ] Échec de PIN sur consultation solde pour 243970000001. Essais restants: 2
+[2026-06-25 14:00:00] [SÉCURITÉ] Échec de PIN sur consultation solde pour 243970000001. Essais restants: 1
+[2026-06-25 14:00:00] [SÉCURITÉ] Échec de PIN sur consultation solde pour 243970000001. Essais restants: 0
+[2026-06-25 14:00:00] [SÉCURITÉ] Rejet de requête: Le compte 243970000001 est COMPTE_BLOQUE (Activité suspecte détectée).
+[2026-06-25 01:00:00] [IA_ALERTE_MITM] Risque ÉLEVÉ détecté pour 243970000001 (Montant: 300.0 USD, Destinataire: 243999999999). Action: SUSPENSION DE LA TRANSACTION ET DEMANDE DE MFA.
+[2026-06-25 01:00:00] [MFA_ECHEC] Informations d'identité incorrectes lors du KYC pour 243970000001. Saisie: JEAN KABULO
+[2026-06-25 01:00:00] [KYC_SUCCES] Identité confirmée pour déblocage standard de 243970000001.
+[2026-06-25 14:00:00] [SÉCURITÉ] Échec de PIN sur consultation solde pour 243970000001. Essais restants: 2
+[2026-06-25 14:00:00] [SÉCURITÉ] Échec de PIN sur consultation solde pour 243970000001. Essais restants: 1
+[2026-06-25 14:00:00] [SÉCURITÉ] Échec de PIN sur consultation solde pour 243970000001. Essais restants: 0
+[2026-06-25 14:00:00] [SÉCURITÉ] Rejet de requête: Le compte 243970000001 est COMPTE_BLOQUE (Activité suspecte détectée).
+[2026-06-25 01:00:00] [IA_ALERTE_MITM] Risque ÉLEVÉ détecté pour 243970000001 (Montant: 300.0 USD, Destinataire: 243999999999). Action: SUSPENSION DE LA TRANSACTION ET DEMANDE DE MFA.
+[2026-06-25 01:00:00] [MFA_ECHEC] Informations d'identité incorrectes lors du KYC pour 243970000001. Saisie: JEAN KABULO
+[2026-06-25 01:00:00] [KYC_SUCCES] Identité confirmée pour déblocage standard de 243970000001.
